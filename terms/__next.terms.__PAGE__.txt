@@ -12,25 +12,27 @@ b:C
 c:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$Ld","p":"$@e","v":null,"s":"$7"}}]]
 8:[["children",{"s":"terms","h":96,"d":{"r":"$L9","p":"$@a","v":"$b","s":"$7"},"c":"$Qc"}]]
 0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/miramake-support/_next/static/chunks/3ha0k09h-0yt-.css","precedence":"next"}],["$","script","script-0",{"src":"/miramake-support/_next/static/chunks/296nl07afc74r.js","async":true}]],["$","html",null,{"lang":"ja","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap"}]]}],["$","body",null,{"className":"antialiased","children":[["$","header",null,{"className":"fixed inset-x-3 top-3 z-50 mx-auto max-w-3xl rounded-full border border-white/70 bg-white/60 shadow-[0_10px_30px_-18px_rgba(29,26,26,0.4)] backdrop-blur-xl","children":["$","div",null,{"className":"flex h-14 items-center justify-between pl-3 pr-2","children":[["$","a",null,{"href":"/miramake-support/","className":"flex items-center gap-2.5 text-[16px] font-black","children":[["$","img",null,{"src":"/miramake-support/img/icon.png","alt":"","width":34,"height":34,"className":"rounded-full"}],"ミラメイク"]}],["$","nav",null,{"className":"flex items-center gap-6","children":[[["$","a","/#features",{"href":"/miramake-support/#features","className":"hidden text-[13.5px] font-bold transition-colors hover:text-rose-deep md:block","children":"特長"}],["$","a","/#how",{"href":"/miramake-support/#how","className":"hidden text-[13.5px] font-bold transition-colors hover:text-rose-deep md:block","children":"使い方"}],["$","a","/#faq",{"href":"/miramake-support/#faq","className":"hidden text-[13.5px] font-bold transition-colors hover:text-rose-deep md:block","children":"よくある質問"}]],["$","$L3",null,{"compact":true}]]}]]}]}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","footer",null,{"className":"overflow-hidden","children":[["$","div",null,{"className":"mx-auto max-w-7xl px-5 pt-14 text-sm md:px-8","children":[["$","ul",null,{"className":"flex flex-wrap gap-x-7 gap-y-2 font-bold","children":[["$","li",null,{"children":["$","a",null,{"href":"/miramake-support/","className":"hover:text-rose-deep","children":["ミラメイク","について"]}]}],[["$","li","/support",{"children":["$","a",null,{"href":"/miramake-support/support.html","className":"hover:text-rose-deep","children":"サポート"}]}],["$","li","/privacy",{"children":["$","a",null,{"href":"/miramake-support/privacy.html","className":"hover:text-rose-deep","children":"プライバシーポリシー"}]}],["$","li","/terms",{"children":["$","a",null,{"href":"/miramake-support/terms.html","className":"hover:text-rose-deep","children":"利用規約"}]}]]]}],["$","p",null,{"className":"mt-6 max-w-2xl text-[13px] leading-relaxed text-soft","children":"このサイトでは、ページが開かれた回数とストアへ進んだ回数だけを数えています。個人を特定する情報は集めていません。"}],["$","p",null,{"className":"mt-2 text-[13px] text-soft","children":["© 2026 ","Ryota Masuda"]}]]}],["$","p",null,{"aria-hidden":true,"className":"heat-text -mb-[0.24em] mt-6 select-none whitespace-nowrap text-center font-serif text-[25vw] leading-none","children":"MiraMake"}]]}]]}]]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":"$Lf","p":"$@10","v":null,"s":"$7"}},"a":"$@11","u":"$@12","b":"nbTBzm2AWxoIJUskzMRXV"}
-14:I[97367,["$2"],"OutletBoundary"]
-15:"$Sreact.suspense"
-17:"ViewportBoundary"
+15:"ViewportBoundary"
+16:I[97367,["$2"],"$15"]
+17:"MetadataBoundary"
 18:I[97367,["$2"],"$17"]
-19:"MetadataBoundary"
-1a:I[97367,["$2"],"$19"]
-1b:I[27201,["$2"],"IconMark"]
+19:"$Sreact.suspense"
+1a:I[27201,["$2"],"IconMark"]
 9:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]
-13:Tae2,<p class="notice"><strong>配信している国・地域</strong><br>本アプリは日本・シンガポール・台湾・香港・米国・インドのApp Storeで配信しています。機能と料金はどの国でも同じです(表示価格はAppleが各国の通貨へ換算します)。</p>
+13:T1793,<p class="notice"><strong>配信している国・地域</strong><br>本アプリは日本・シンガポール・台湾・香港・米国・インドのApp Storeで配信しています。写真をなりたい顔に近づける加工は、日本のApp Storeをお使いの方はサーバーで、ほかの国や地域のApp Storeをお使いの方は端末の中で行います。表示価格はAppleが各国の通貨へ換算します。</p>
 
 <h2>1. サービス内容</h2>
-<p>本アプリは、あなたの顔写真と「なりたい顔」の写真を比較し、近さのスコアと差分の可視化を提供します。スコアや差分は見た目の印象の目安であり、医学的な診断・評価ではありません。結果には個人差があります。</p>
+<p>本アプリは、あなたの顔写真を加工して、なりたい顔に近づけた写真を作ります。日本のApp Storeをお使いの方の写真は、サーバーのAIで加工します。ほかの国や地域のApp Storeをお使いの方の写真は、端末の中で加工します。そのほかの調整は端末の中で行います。できる写真は、実際の顔やメイクの仕上がりを保証するものではありません。サーバーで加工した写真はAIが作ったもので、写真のファイルに、AIで加工した記録が入ります。あわせて、あなたの顔写真と「なりたい顔」の写真を比較し、近さのスコアと差分の可視化を提供します。スコアや差分は見た目の印象の目安であり、医学的な診断・評価ではありません。結果には個人差があります。</p>
 
-<h2>2. アカウント</h2>
-<p>本アプリの利用にアカウント登録は不要です。</p>
+<h2>2. アカウントと年齢</h2>
+<p>本アプリの利用にアカウント登録は不要です。本アプリは13歳以上の方を対象としています。写真をサーバーで加工する機能は、16歳以上の方だけがご利用いただけます。</p>
 
 <h2>3. 料金と課金</h2>
 <ul>
-  <li>ミラメイク Plus(サブスクリプション)は、選択したプラン(1ヶ月または1年)ごとに自動更新され、期間終了の24時間前までに解約しない限り、App Storeのお支払い方法に課金されます。</li>
+  <li>カメラでの撮影と、撮ったままの写真や動画の保存は無料です。写真をなりたい顔に近づける機能は、通算3回まで無料です。4回目からはミラメイク Plusでご利用いただけます。サーバーで加工する場合は、Plusで1日10回までです。サーバーで加工する場合は、写真ができた時点で1回と数え、できなかったときは数えません。端末の中で加工する場合は、写真を保存した時点で1回と数えます。サーバーが混んでいるときや、うまくいかない送信が続いたときは、一時的に使えないことがあります。メイクの色の一部とこまかい調整も、ミラメイク Plusでご利用いただけます。近づけた写真がアプリの中に残るのは7日間で、ミラメイク Plusでは期限がありません（端末の「写真」に保存した分は消えません）。</li>
+  <li>診断は、初めて起動してから7日間は何回でも無料です。8日目からは1日2回まで無料で、それ以上はミラメイク Plusでご利用いただけます。</li>
+  <li>AIメイクアドバイスは、1週間（月曜始まり）に1回まで無料です。そのあとは1回ぶんの購入か、ミラメイク Plusでご利用いただけます。</li>
+  <li>ミラメイク Plus（サブスクリプション）は、選択したプラン（1ヶ月または1年）ごとに自動更新され、期間終了の24時間前までに解約しない限り、App Storeのお支払い方法に課金されます。</li>
   <li>解約はいつでもApp Storeの「サブスクリプション」設定から行えます。解約後も、支払い済み期間の終了までPlus機能を利用できます。</li>
   <li>返金はAppleの返金ポリシーに従います。</li>
 </ul>
@@ -38,28 +40,36 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$Ld","p":"$@e","v":null,"s":"$7
 <h2>4. 禁止事項</h2>
 <p>次の行為を禁止します。</p>
 <ul>
-  <li>本人の同意なく他人の顔写真を本アプリに使用すること</li>
+  <li>写っている人の同意を得ずに、公開、販売、広告のために他人の顔写真を使うこと</li>
+  <li>他人になりすますこと。作った写真を、その人が実際に写っている写真だと見せかけること</li>
+  <li>他人の名誉を傷つける写真を作ること、または公開すること</li>
+  <li>性的な写真、18歳未満の人を性的に見せる写真を作ること、または公開すること</li>
+  <li>できた写真のファイルに入るAIの記録を消して公開すること</li>
   <li>本アプリの解析・複製・再配布</li>
 </ul>
+<p>芸能人など他人の写真をなりたい顔に登録するときは、自分だけで見るために使ってください。</p>
+<p>禁止事項に当たる使い方が分かったときは、その端末でのご利用をお断りすることがあります。</p>
 
 <h2>5. AIメイクアドバイス</h2>
-<p>AIメイクアドバイスは、お客様が「AIに聞く」を押したときだけ生成します。月が変わるごとに1回まで無料で、そのあとは1回ぶんの購入か、ミラメイク Plusでご利用いただけます。</p>
-<p>送信するのは診断の数値と、顔立ちを表す3つのことばだけで、顔写真は送りません。詳しくは<a href="./privacy.html">プライバシーポリシー</a>第1条をご確認ください。</p>
-<p>内容は化粧の方法についての一般的な助言であり、医療行為ではありません。結果を保証するものではなく、肌に異常を感じたときは使用を中止してください。添えている動画は第三者がYouTubeで公開しているもので、運営者(Ryota Masuda)が作ったものではありません。</p>
+<p>AIメイクアドバイスは、あなたが「AIに聞く」を押したときだけ生成します。はじめて押したときに説明を出し、同意した場合にだけ、診断の数値と、顔立ちを表すことばなどをGoogleへ送ります。顔写真は送りません。詳しくは<a href="./privacy.html">プライバシーポリシー</a>第3条をご確認ください。</p>
+<p>内容は化粧の方法についての一般的な助言であり、医療行為ではありません。結果を保証するものではなく、肌に異常を感じたときは使用を中止してください。添えている動画は第三者がYouTubeで公開しているもので、運営者が作ったものではありません。</p>
 
 <h2>6. 免責</h2>
-<p>運営者(Ryota Masuda)は、本アプリの利用により生じた損害について、運営者に故意または重過失がある場合を除き、責任を負いません。</p>
+<p>運営者は、本アプリの利用により生じた損害について、運営者に故意または重過失がある場合を除き、責任を負いません。</p>
 
 <h2>7. 準拠法</h2>
 <p>本規約は日本法に準拠します。</p>
 
 <h2>8. お問い合わせ</h2>
-<p class="contact"><a href="mailto:m.ryota1222@gmail.com">m.ryota1222@gmail.com</a></p>d:["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto max-w-3xl px-5 pb-20 pt-28","children":[["$","h1",null,{"className":"font-display text-[clamp(28px,6vw,40px)] font-extrabold leading-snug","children":"利用規約"}],["$","p",null,{"className":"mt-5 text-soft","dangerouslySetInnerHTML":{"__html":"本規約は、iOSアプリ「ミラメイク」(英語名 MiraMake。以下「本アプリ」)の利用条件を定めるものです。アプリ内に表示される利用規約と同じ内容です。"}}],["$","p",null,{"className":"legal mt-2 text-sm","dangerouslySetInnerHTML":{"__html":"<a href=\"./terms_en.html\">English version of these Terms of Use</a> / <a href=\"./terms_zh-hant.html\">本使用條款的繁體中文版</a>"}}],["$","div",null,{"className":"legal mt-10","dangerouslySetInnerHTML":{"__html":"$13"}}],["$","p",null,{"className":"mt-12 border-t border-line pt-6 text-sm text-soft","dangerouslySetInnerHTML":{"__html":"最終更新日: 2026年8月12日<br>運営者: Ryota Masuda"}}]]}],null,["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}]
-f:["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"利用規約 : ミラメイク(MiraMake)"}],["$","meta","1",{"name":"description","content":"ミラメイクを使うときの決まりを定めたページです。"}],["$","meta","2",{"name":"application-name","content":"ミラメイク"}],["$","meta","3",{"property":"og:title","content":"ミラメイク : なりたい顔との違いが色で出る顔診断アプリ"}],["$","meta","4",{"property":"og:description","content":"なりたい顔の写真を1枚えらんで今日の顔を撮ると、近さが0〜100%で出て、違うところが顔の写真の上に色で出ます。撮った写真は端末の外へ出ません。iPhone と Android に対応。"}],["$","meta","5",{"property":"og:url","content":"https://ryota1222cx.github.io/miramake-support"}],["$","meta","6",{"property":"og:site_name","content":"ミラメイク(MiraMake)"}],["$","meta","7",{"property":"og:locale","content":"ja_JP"}],["$","meta","8",{"property":"og:image","content":"https://ryota1222cx.github.io/miramake-support/img/og.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"ミラメイク : なりたい顔との違いが色で出る顔診断アプリ"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"ミラメイク : なりたい顔との違いが色で出る顔診断アプリ"}],["$","meta","15",{"name":"twitter:description","content":"なりたい顔の写真を1枚えらんで今日の顔を撮ると、近さが0〜100%で出て、違うところが顔の写真の上に色で出ます。撮った写真は端末の外へ出ません。iPhone と Android に対応。"}],["$","meta","16",{"name":"twitter:image","content":"https://ryota1222cx.github.io/miramake-support/img/og.png"}],["$","link","17",{"rel":"icon","href":"/miramake-support/img/icon.png"}],["$","link","18",{"rel":"apple-touch-icon","href":"/miramake-support/img/icon.png"}],["$","$L1b","19",{}]]}]}],null]}],null]}]
+<p class="contact">連絡先: <a href="mailto:m.ryota1222@gmail.com">m.ryota1222@gmail.com</a></p>
+<p>写真の無断使用や、禁止事項に当たる写真、おかしなAIの文を見つけたときは、設定の「問題を知らせる」から開くサポートのページ（<a href="./support.html">https://ryota1222cx.github.io/miramake-support/support.html</a>）のとおりにお知らせください。</p>d:["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto max-w-3xl px-5 pb-20 pt-28","children":[["$","h1",null,{"className":"font-display text-[clamp(28px,6vw,40px)] font-extrabold leading-snug","children":"利用規約"}],["$","p",null,{"className":"mt-5 text-soft","dangerouslySetInnerHTML":{"__html":"本規約は、iOSアプリ「ミラメイク」(英語名 MiraMake。以下「本アプリ」)の利用条件を定めるものです。アプリ内に表示される利用規約と同じ内容です。"}}],["$","p",null,{"className":"legal mt-2 text-sm","dangerouslySetInnerHTML":{"__html":"<a href=\"./terms_en.html\">English version of these Terms of Use</a> / <a href=\"./terms_zh-hant.html\">本使用條款的繁體中文版</a>"}}],["$","div",null,{"className":"legal mt-10","dangerouslySetInnerHTML":{"__html":"$13"}}],["$","p",null,{"className":"mt-12 border-t border-line pt-6 text-sm text-soft","dangerouslySetInnerHTML":{"__html":"最終更新日: 2026年11月23日<br>運営者: Ryota Masuda"}}]]}],null,"$L14"]}]
+f:["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"利用規約 : ミラメイク(MiraMake)"}],["$","meta","1",{"name":"description","content":"ミラメイクを使うときの決まりを定めたページです。"}],["$","meta","2",{"name":"application-name","content":"ミラメイク"}],["$","meta","3",{"property":"og:title","content":"ミラメイク : なりたい顔との違いが色で出る顔診断アプリ"}],["$","meta","4",{"property":"og:description","content":"なりたい顔の写真を1枚えらんで今日の顔を撮ると、近さが0〜100%で出て、違うところが顔の写真の上に色で出ます。診断は端末の中だけで行います。iPhone と Android に対応。"}],["$","meta","5",{"property":"og:url","content":"https://ryota1222cx.github.io/miramake-support"}],["$","meta","6",{"property":"og:site_name","content":"ミラメイク(MiraMake)"}],["$","meta","7",{"property":"og:locale","content":"ja_JP"}],["$","meta","8",{"property":"og:image","content":"https://ryota1222cx.github.io/miramake-support/img/og.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"ミラメイク : なりたい顔との違いが色で出る顔診断アプリ"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"ミラメイク : なりたい顔との違いが色で出る顔診断アプリ"}],["$","meta","15",{"name":"twitter:description","content":"なりたい顔の写真を1枚えらんで今日の顔を撮ると、近さが0〜100%で出て、違うところが顔の写真の上に色で出ます。診断は端末の中だけで行います。iPhone と Android に対応。"}],["$","meta","16",{"name":"twitter:image","content":"https://ryota1222cx.github.io/miramake-support/img/og.png"}],["$","link","17",{"rel":"icon","href":"/miramake-support/img/icon.png"}],["$","link","18",{"rel":"apple-touch-icon","href":"/miramake-support/img/icon.png"}],["$","$L1a","19",{}]]}]}],null]}],null]}]
+1b:I[97367,["$2"],"OutletBoundary"]
 7:300
-16:null
+14:["$","$L1b",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]
 12:true
 7:C
+1c:null
 11:0
 a:"$undefined"
 6:"$undefined"
