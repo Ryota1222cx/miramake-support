@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy : MiraMake</title>
-<meta name="description" content="Privacy Policy for the iOS app MiraMake. The diagnosis runs on the device, and photos are sent to a server only when you agree and tap.">
+<meta name="description" content="Privacy Policy for the iOS app MiraMake. The diagnosis and the editing of photos and videos run on the device, and photos and videos are never sent off it.">
 <style>
 /* 公開ページは端末のダークモード設定に関わらず白背景で固定する */
 :root {
@@ -82,108 +82,91 @@ footer a { color: var(--muted); }
   <p class="lead">This is the English version. <a href="./privacy.html">日本語版はこちら</a> / <a href="./privacy_zh-hant.html">繁體中文版</a>. In case of any discrepancy, the Japanese version prevails.</p>
 </header>
 
-<p class="notice"><strong>Photos are sent to a server only when you agree and tap</strong><br>Face analysis (the diagnosis) finishes inside your iPhone. A face photo leaves your device only when a user of the Japan App Store has read the explanation, agreed, and tapped "To Ideal face" (Section 4). At that time the server turns the position and features of the faces in the two photos into numbers and uses them for the processing. Neither the photos nor the numbers are stored on a server. Along with the photos, the App sends a number for counting uses and values that show the request came from the App. Photos of users of the App Store in other countries and regions are processed on their device only. When you tap "Ask the AI", and only if you have agreed, analysis numbers and words describing your features are sent (Section 3). No photo is sent then.</p>
+<p class="notice"><strong>Photos and videos never leave your device</strong><br>Face analysis (the diagnosis), bringing a photo closer to your ideal face, and touching up videos all finish inside your iPhone. Face photos and videos are never sent off your device. Data leaves your device only when you tap "Ask the AI", which has an AI write makeup advice, and agree to the sending. Then analysis numbers and words describing your features are sent to Google's AI (Section 3). No photo is sent.</p>
 <p>This is the same content as the Privacy Policy shown inside the App, with a detailed description of face data (2.1 to 2.5) and Sections 10 to 12 added.</p>
 
 <h2>1. Information we handle</h2>
 <p>The App handles the following information.</p>
 <ul>
-  <li>Face photos you capture or select (selfies and ideal face photos), handled only on your device except for the processing in Section 4</li>
+  <li>Face photos you capture or select (selfies and ideal face photos), and the photos made from them. They are handled only on your device</li>
   <li>Analysis results computed on your device from those photos (facial feature values and scores)</li>
-  <li>Numbers the server computes from the photos during the processing in Section 4 (the positions of 106 points on the face, and numbers describing facial features). They disappear when processing ends</li>
-  <li>Video and sound you record with the camera. They are only saved to Photos on your device, are not analyzed, and are never sent off your device</li>
-  <li>How many times you have brought a photo closer to your ideal face, and a number used to count it (a random number the App makes for each device; for Plus members, the purchase number)</li>
-  <li>A key number and a public key used to check that a request came from the App (made by Apple's App Attest; they contain no hardware number and no name)</li>
+  <li>Numbers computed on your device from photos and videos during the processing in Section 4 (such as the positions of 106 points on the face). They are never sent off your device</li>
+  <li>Video and sound you record with the camera. They are touched up on your device and only saved to Photos on your device. They are not analyzed and are never sent off your device</li>
+  <li>How many times you have brought a photo closer to your ideal face, and how many touched-up videos you have made. They are counted on your device and are not sent to the operator</li>
   <li>Values made from the connection to count AI Makeup Advice uses per day (they tell connections and app types apart and cannot be reversed)</li>
 </ul>
 <p>No account registration is required. We do not collect names, email addresses, location data, contacts, or advertising identifiers.</p>
 
 <h2>2. How face data is handled</h2>
-<p><strong>Where the diagnosis happens</strong>: The diagnosis runs entirely on your device (CoreML). Face photos are never sent off your device for the diagnosis.</p>
-<p><strong>What is computed during processing</strong>: Only during the processing in Section 4, the server computes the positions of 106 points on the face and numbers describing facial features from the two photos you sent and from the photos in process. It compares these numbers to decide the strength of the edit. The numbers disappear when processing ends.</p>
+<p><strong>Where analysis and processing happen</strong>: The diagnosis and the processing in Section 4 run entirely on your device (CoreML). Face photos are never sent off your device.</p>
+<p><strong>What is computed during processing</strong>: During the processing in Section 4, your device computes the positions of 106 points on the face and uses them to bring the shape of the face in the photo closer to your ideal face. These numbers are never sent off your device.</p>
 <p><strong>What we do not use</strong>: The App does not use the TrueDepth camera, ARKit face tracking, depth data, or Face ID. It handles ordinary 2D photos only.</p>
 <p><strong>What we never do</strong>: Photos and numbers are never used to find out whose face it is, to verify identity, or to match against a list of other people's faces.</p>
-<p><strong>Limited purpose</strong>: Face photos, analysis results, and face numbers are never used for advertising, marketing, or training machine learning models. Face photos are given to no one other than the providers that perform the processing in Section 4. No behavioral tracking is performed.</p>
+<p><strong>Limited purpose</strong>: Face photos, analysis results, and face numbers are never used for advertising, marketing, or training machine learning models. Face photos are given to no one. No behavioral tracking is performed.</p>
 <h3>2.1 Face data we collect</h3>
 <ul>
   <li>Face photos that you take or that you choose from your photo library</li>
   <li>The photo you register as your "ideal face"</li>
-  <li>Numbers computed on your device from those photos: a face feature vector (512 dimensions), the coordinates of 106 facial points, and 19 ratios derived from those points</li>
-  <li>Numbers computed on the server during the processing in Section 4: the positions of 106 points on the face and a face feature vector (512 dimensions). They disappear when processing ends</li>
+  <li>Numbers computed on your device from those photos: the coordinates of 106 facial points and ratios derived from those points</li>
 </ul>
 <h3>2.2 How we use face data</h3>
 <ul>
   <li>To show a score of how close you are to the ideal face that you yourself registered</li>
   <li>To show a map of the differences by facial region, so you can practise your makeup</li>
-  <li>In the processing in Section 4, to bring a photo closer to your ideal face and to decide the strength of the edit</li>
+  <li>In the processing in Section 4, to bring the shape of the face in a photo closer to your ideal face</li>
 </ul>
 <h3>2.3 Disclosure and sharing with third parties</h3>
 <ul>
   <li>We never sell face data</li>
-  <li>For the processing in Section 4, two photos are passed to Supabase Pte. Ltd. and Modal Labs, Inc. They are passed to no other third party</li>
+  <li>Face photos are given to no one</li>
   <li>We never use face data for advertising, marketing, profiling, or to train machine learning models of ours or of anyone else</li>
   <li>The numbers you send with "Ask the AI" are passed to Google LLC so that the text can be written. No photo is passed (Section 3)</li>
 </ul>
 <h3>2.4 Where face data is stored</h3>
 <ul>
   <li>On your device: face photos and analysis results are stored in the App's own container, encrypted so that they cannot be decrypted while the device is locked, and excluded from iCloud backup. Deleting the App deletes this face data</li>
-  <li>On the server: neither face photos nor face numbers are stored</li>
+  <li>On the server: face photos and face numbers are never sent to a server, so there are none on the server. What "Ask the AI" sends and what is kept are described in Section 3</li>
 </ul>
 <h3>2.5 Retention and deletion of face data</h3>
 <ul>
   <li>On your device: retained until you delete it or delete the App. The period for records is described in Section 5. You can erase the face data on your device at any time from the App's settings screen</li>
-  <li>On the server: face data disappears when processing ends</li>
+  <li>On the server: face photos and face numbers are never sent to a server, so there are none on the server. No deletion request is needed</li>
 </ul>
 
 <h2>3. Information sent for AI Makeup Advice</h2>
 <p>Only when you tap "Ask the AI", the following is sent. An explanation is shown the first time, and nothing is sent unless you agree. You can withdraw your consent at any time in Settings under "Sending to the AI".</p>
 <ul>
   <li>Your total score (0 to 100)</li>
-  <li>For each of the 11 measurements: the name of the measurement, the words for your current and goal features, and the size of the gap</li>
+  <li>For each facial measurement (eyes, brows, nose, mouth, face shape, and so on): the name of the measurement, the words for your current and goal features, and the size of the gap</li>
   <li>Three plain words for your facial balance (close-set or wide-set, childlike or mature, straight or curved)</li>
   <li>The name of the part you asked about</li>
   <li>The display language of the App (to decide the language of the advice)</li>
 </ul>
 <p><strong>What is not sent</strong>: No face photo, name, email address, phone number, or number that identifies the device is sent.</p>
-<p><strong>Where it goes</strong>: It passes through Supabase Pte. Ltd. (a Singapore company; server in Tokyo) to the Gemini API of Google LLC (a United States company), which writes the advice text. Google's computers are not necessarily in the United States. The rules in those countries are the same as described in Section 4. When looking for the videos that come with the advice, only the search words are sent to the YouTube Data API of Google LLC.</p>
+<p><strong>Where it goes</strong>: It passes through Supabase Pte. Ltd. (a Singapore company; server in Tokyo) to the Gemini API of Google LLC (a United States company), which writes the advice text. Google's computers are not necessarily in the United States. When looking for the videos that come with the advice, only the search words are sent to the YouTube Data API of Google LLC.</p>
+<p><strong>Rules in the recipients' countries</strong>: The United States has no cross-sector federal law corresponding to Japan's Act on the Protection of Personal Information. Singapore has a law that protects personal data (the Personal Data Protection Act). According to materials of Japan's Personal Information Protection Commission, both countries take part in a common set of rules for personal information that crosses borders (the APEC Cross-Border Privacy Rules, CBPR; the United States since July 2012, Singapore since February 2018).</p>
 <p><strong>What Google keeps</strong>: What was sent and the advice that was written. Google keeps them for 55 days to monitor abuse.</p>
 <p><strong>What the operator's server keeps</strong>: Neither what was sent nor the advice is kept. What remains is the daily total for all users, a cache of video search results, values that tell connections and app types apart with that day's count, and connection records (IP address and time) for a short period. Those values are computed by mixing a key that only the operator's server holds with the date, and cannot be reversed. They are deleted the first time anyone asks on a later day. They are never kept together with the analysis numbers.</p>
 
-<h2>4. Information sent to bring a photo closer to your ideal face</h2>
-<p>This processing runs on a server only for users of the Japan App Store. Photos of users of the App Store in other countries and regions are processed on their device only and are not sent out.</p>
-<p>Only when you tap "To Ideal face", the following is sent. An explanation is shown the first time, and nothing is sent unless you agree. You can withdraw your consent at any time in Settings under "Sending photos". If you do not agree, you can still adjust photos on your device only.</p>
-<ul>
-  <li>The photo you took and the ideal face photo you have selected (reduced to at most 1600 pixels on the longer side; location and other capture records are not included)</li>
-  <li>A device number for counting (a random number made by the App) and a number made for each request. For Plus members, also the App Store proof of purchase</li>
-  <li>A key number, a public key, and a signature used to check that the request came from the App (made by Apple's App Attest; they contain no hardware number and no name). When the key is first made, your device communicates with Apple's servers</li>
-</ul>
-<p>After you agree, the device number is also sent when the App checks how many uses remain and when you tap "Cancel". For Plus members, the proof of purchase is sent too. No photo is sent in either case.</p>
-<p><strong>Where it goes</strong>: The recipients are Supabase Pte. Ltd. (a Singapore company; the server the photos pass through is in Tokyo) and Modal Labs, Inc. (a United States company). Modal Labs' computers process the photos using an image-generating AI (FLUX.2 klein). Modal Labs runs computers in several countries and the App does not specify a country, so the computer that does the processing is not necessarily in the United States.</p>
-<p><strong>Rules in the recipients' countries</strong>: The United States has no cross-sector federal law corresponding to Japan's Act on the Protection of Personal Information. Singapore has a law that protects personal data (the Personal Data Protection Act). According to materials of Japan's Personal Information Protection Commission, both countries take part in a common set of rules for personal information that crosses borders (the APEC Cross-Border Privacy Rules, CBPR; the United States since July 2012, Singapore since February 2018).</p>
-<p><strong>How the recipients handle it</strong>: Modal Labs' terms state that customer data is removed after processing and is not used to train AI. Photos only pass through Supabase and are not stored there.</p>
-<p><strong>What is not kept</strong>: The photos you send, the finished photos, and the face numbers are not stored on the servers the operator uses. They disappear when processing ends, so no deletion request is needed.</p>
-<p><strong>What is kept</strong>: The device number and the purchase number are turned into values that cannot be reversed (HMAC-SHA-256), computed with a key that only the operator's server holds. The following is kept.</p>
-<ul>
-  <li>For each value, the number of uses and their dates</li>
-  <li>For Plus members, the pair of the purchase value and the device value, the number of uses, and the first and last times of use. A pair not used for 30 days is deleted the next time that purchase is used for processing</li>
-  <li>Notes that prevent a resend from being counted twice (the number made for each request and a value from which the photo cannot be restored). Notes older than 2 days are deleted the next time anyone uses the processing</li>
-  <li>To check that requests came from the App: the key number, the public key, a copy of the proof issued by Apple, a serial number of signatures, and the times of registration and use. They are kept together with the device value</li>
-  <li>Daily counts of processing results (words such as made, or no face found) and of the check results. They contain no number and no photo</li>
-  <li>Connection records (IP address and time) for server operation. They remain at Supabase for a short period</li>
-</ul>
-<p>The records of uses and keys are kept while the App is in service. To have them deleted, write to the contact in Section 8.</p>
-<p><strong>The finished photo</strong>: The file of a photo processed on the server contains a record that it was edited with AI (IPTC DigitalSourceType). No mark appears on the picture itself. The record may be lost when the file is passed to other apps or services.</p>
+<h2>4. Bringing a photo closer to your ideal face, and touching up videos</h2>
+<p>Both kinds of processing run only inside your iPhone. The photo you took, your ideal face photo, the finished photo, and the videos you record are never sent off your device.</p>
+<p><strong>How it works</strong>: An AI on your device finds the positions of 106 points on the face. Based on them, the App brings the position and size of the eyes, nose, mouth, and face outline in your photo closer to your ideal face photo. It also adjusts the brightness and color of the skin. It does not draw a new face with an image-generating AI.</p>
+<p><strong>The first time you use it</strong>: A screen asks you to confirm that you will not use it for impersonation or sexual images.</p>
+<p><strong>Touching up videos</strong>: A video you record with the App is touched up on your device and then saved to the Photos app on your iPhone. So that the processing can continue when you switch to another app, the App uses an iOS feature that keeps work running in the background. Even then, the video is never sent off your device.</p>
+<p><strong>Counts</strong>: The number of photos brought closer to your ideal face and of touched-up videos is counted on your device and is not sent to the operator.</p>
+<p><strong>The finished photo</strong>: Because AI is used to find the positions on the face, the file of a photo brought closer to your ideal face contains a record showing that it was edited using AI (the DigitalSourceType field of IPTC, a standard for photo records). No mark appears on the picture itself. The record may be lost when the file is passed to other apps or services.</p>
 <p>The "Pro Review reservation" present in an earlier version has been withdrawn. Every photo that had been submitted through it has been deleted from our server.</p>
 
 <h2>5. On-device storage</h2>
-<p>Selfies, ideal face photos, and diary records stay on your device. They are stored encrypted (they cannot be decrypted while the device is locked) and are excluded from iCloud backup. Deleting the App deletes this data from your device.</p>
+<p>Selfies, ideal face photos, processed photos, and diary records stay on your device. They are stored encrypted (they cannot be decrypted while the device is locked) and are excluded from iCloud backup. Deleting the App deletes this data from your device.</p>
+<p>Videos being recorded or touched up are kept on your device temporarily by the App. So that recording and processing can continue while the device is locked, these videos are saved in a form the App can read even while the device is locked, once you have unlocked it after it starts. The temporary videos are deleted when processing ends, or when the App saves the video as shot to the Photos app because it could not be touched up.</p>
 <p>Diary records are automatically deleted after 7 days on the free plan (Plus members' records are kept until deleted). After a Plus subscription ends there is a 30-day grace period, during which no records or photos are deleted. The AI makeup advice you have read is deleted on the same schedule as the record it belongs to.</p>
 
 <h2>6. Payment information</h2>
 <p>Purchases are processed through Apple's App Store. We never receive or store your credit card details.</p>
 
 <h2>7. Age requirement</h2>
-<p>The App is intended for users aged 13 or older. Only users aged 16 or older may use the processing in Section 4.</p>
+<p>The App is intended for users aged 13 or older.</p>
 
 <h2>8. Contact</h2>
 <p class="contact">Contact: <a href="mailto:m.ryota1222@gmail.com">m.ryota1222@gmail.com</a></p>
@@ -196,19 +179,19 @@ footer a { color: var(--muted); }
 
 <h2>10. Camera, microphone, and notifications</h2>
 <ul>
-  <li>Camera: used to take photos and videos, for the diagnosis, and for editing photos. Photos are sent to a server only for the processing in Section 4</li>
+  <li>Camera: used to take photos and videos, see how close your face is to the face you want to look like, and edit photos and videos. Photos and videos never leave your device</li>
   <li>Microphone: used to record sound when you shoot a video. The sound is not sent off your device</li>
   <li>Notifications: local notifications generated on your device. They do not pass through any external server</li>
 </ul>
 
 <h2>11. Security</h2>
-<p>Communication with our server is encrypted using HTTPS. The server does not store photos. Face photos on your device are stored with a protection class that prevents decryption while the device is locked.</p>
+<p>Communication for "Ask the AI" is encrypted using HTTPS. Photos and videos are never sent off your device. Face photos on your device are stored with a protection class that prevents decryption while the device is locked.</p>
 
 <h2>12. For users of the Android app</h2>
-<p>The processing in Section 4, and the consent screen and settings in Section 3, belong to the iPhone app. The Android app does not send photos to a server. What "Ask the AI" in the Android app sends, and what Google and the operator's server keep, is the same as in Section 3.</p>
+<p>The processing in Section 4, and the consent screen and settings in Section 3, belong to the iPhone app. The Android app also never sends photos off the device. What "Ask the AI" in the Android app sends, and what Google and the operator's server keep, is the same as in Section 3.</p>
 
 <footer>
-  <p>Effective date: 29 July 2026<br>Last updated: 23 November 2026<br>Operator: Ryota Masuda</p>
+  <p>Effective date: 29 July 2026<br>Last updated: 8 December 2026<br>Operator: Ryota Masuda</p>
   <p><a href="./support_en.html">Back to the support page</a></p>
 </footer>
 

@@ -19,17 +19,17 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$Ld","p":"$@e","v":null,"s":"$7
 19:"$Sreact.suspense"
 1a:I[27201,["$2"],"IconMark"]
 9:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]
-13:T1793,<p class="notice"><strong>配信している国・地域</strong><br>本アプリは日本・シンガポール・台湾・香港・米国・インドのApp Storeで配信しています。写真をなりたい顔に近づける加工は、日本のApp Storeをお使いの方はサーバーで、ほかの国や地域のApp Storeをお使いの方は端末の中で行います。表示価格はAppleが各国の通貨へ換算します。</p>
+13:T17db,<p class="notice"><strong>配信している国・地域</strong><br>本アプリは日本・シンガポール・台湾・香港・米国・インドのApp Storeで配信しています。写真の加工は、すべてお使いの端末の中で行い、写真を外へ送りません。日本以外のApp Storeをお使いの方は、なりたい顔に寄せる代わりに、端末の中で写真を整えます。表示価格はAppleが各国の通貨へ換算します。</p>
 
 <h2>1. サービス内容</h2>
-<p>本アプリは、あなたの顔写真を加工して、なりたい顔に近づけた写真を作ります。日本のApp Storeをお使いの方の写真は、サーバーのAIで加工します。ほかの国や地域のApp Storeをお使いの方の写真は、端末の中で加工します。そのほかの調整は端末の中で行います。できる写真は、実際の顔やメイクの仕上がりを保証するものではありません。サーバーで加工した写真はAIが作ったもので、写真のファイルに、AIで加工した記録が入ります。あわせて、あなたの顔写真と「なりたい顔」の写真を比較し、近さのスコアと差分の可視化を提供します。スコアや差分は見た目の印象の目安であり、医学的な診断・評価ではありません。結果には個人差があります。</p>
+<p>本アプリは、あなたの顔写真を加工して、なりたい顔に近づけた写真を作ります。加工は、すべてお使いの端末の中で行い、写真を外へ送りません。日本以外のApp Storeをお使いの方は、なりたい顔に寄せる代わりに、端末の中で写真を整えます。できる写真は、実際の顔やメイクの仕上がりを保証するものではありません。なりたい顔に近づけた写真のファイルには、AIを使って加工した記録が入ります。あわせて、あなたの顔写真と「なりたい顔」の写真を比較し、近さのスコアと差分の可視化を提供します。スコアや差分は見た目の印象の目安であり、医学的な診断・評価ではありません。結果には個人差があります。</p>
 
 <h2>2. アカウントと年齢</h2>
-<p>本アプリの利用にアカウント登録は不要です。本アプリは13歳以上の方を対象としています。写真をサーバーで加工する機能は、16歳以上の方だけがご利用いただけます。</p>
+<p>本アプリの利用にアカウント登録は不要です。本アプリは13歳以上の方を対象としています。</p>
 
 <h2>3. 料金と課金</h2>
 <ul>
-  <li>カメラでの撮影と、撮ったままの写真や動画の保存は無料です。写真をなりたい顔に近づける機能は、通算3回まで無料です。4回目からはミラメイク Plusでご利用いただけます。サーバーで加工する場合は、Plusで1日10回までです。サーバーで加工する場合は、写真ができた時点で1回と数え、できなかったときは数えません。端末の中で加工する場合は、写真を保存した時点で1回と数えます。サーバーが混んでいるときや、うまくいかない送信が続いたときは、一時的に使えないことがあります。メイクの色の一部とこまかい調整も、ミラメイク Plusでご利用いただけます。近づけた写真がアプリの中に残るのは7日間で、ミラメイク Plusでは期限がありません（端末の「写真」に保存した分は消えません）。</li>
+  <li>カメラでの撮影と、撮ったままの写真や動画の保存は無料です。写真をなりたい顔に近づける機能は1日3回まで、加工をかけた動画は1日2本まで無料です。それを超えてお使いになる場合は、ミラメイク Plusでご利用いただけます。ミラメイク Plusでも、なりたい顔に近づけた写真を作るのは1日10回までです。加工をかけた動画は、ミラメイク Plusでは本数の上限がありません。1日は、お使いの端末の日付で区切ります。写真は、できた時点で1回と数え、できなかったときは数えません。日本以外のApp Storeをお使いの方（第1条のとおり、写真を整える機能になります）は、整えた写真を保存した時点で1回と数えます。動画は、加工が終わった時点で1本と数え、加工できなかったときは数えません。回数と本数は端末の中で数えます。メイクの色の一部とこまかい調整も、ミラメイク Plusでご利用いただけます。近づけた写真がアプリの中に残るのは7日間で、ミラメイク Plusでは期限がありません（端末の「写真」に保存した分は消えません）。</li>
   <li>診断は、初めて起動してから7日間は何回でも無料です。8日目からは1日2回まで無料で、それ以上はミラメイク Plusでご利用いただけます。</li>
   <li>AIメイクアドバイスは、1週間（月曜始まり）に1回まで無料です。そのあとは1回ぶんの購入か、ミラメイク Plusでご利用いただけます。</li>
   <li>ミラメイク Plus（サブスクリプション）は、選択したプラン（1ヶ月または1年）ごとに自動更新され、期間終了の24時間前までに解約しない限り、App Storeのお支払い方法に課金されます。</li>
@@ -48,7 +48,6 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$Ld","p":"$@e","v":null,"s":"$7
   <li>本アプリの解析・複製・再配布</li>
 </ul>
 <p>芸能人など他人の写真をなりたい顔に登録するときは、自分だけで見るために使ってください。</p>
-<p>禁止事項に当たる使い方が分かったときは、その端末でのご利用をお断りすることがあります。</p>
 
 <h2>5. AIメイクアドバイス</h2>
 <p>AIメイクアドバイスは、あなたが「AIに聞く」を押したときだけ生成します。はじめて押したときに説明を出し、同意した場合にだけ、診断の数値と、顔立ちを表すことばなどをGoogleへ送ります。顔写真は送りません。詳しくは<a href="./privacy.html">プライバシーポリシー</a>第3条をご確認ください。</p>
@@ -62,7 +61,7 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$Ld","p":"$@e","v":null,"s":"$7
 
 <h2>8. お問い合わせ</h2>
 <p class="contact">連絡先: <a href="mailto:m.ryota1222@gmail.com">m.ryota1222@gmail.com</a></p>
-<p>写真の無断使用や、禁止事項に当たる写真、おかしなAIの文を見つけたときは、設定の「問題を知らせる」から開くサポートのページ（<a href="./support.html">https://ryota1222cx.github.io/miramake-support/support.html</a>）のとおりにお知らせください。</p>d:["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto max-w-3xl px-5 pb-20 pt-28","children":[["$","h1",null,{"className":"font-display text-[clamp(28px,6vw,40px)] font-extrabold leading-snug","children":"利用規約"}],["$","p",null,{"className":"mt-5 text-soft","dangerouslySetInnerHTML":{"__html":"本規約は、iOSアプリ「ミラメイク」(英語名 MiraMake。以下「本アプリ」)の利用条件を定めるものです。アプリ内に表示される利用規約と同じ内容です。"}}],["$","p",null,{"className":"legal mt-2 text-sm","dangerouslySetInnerHTML":{"__html":"<a href=\"./terms_en.html\">English version of these Terms of Use</a> / <a href=\"./terms_zh-hant.html\">本使用條款的繁體中文版</a>"}}],["$","div",null,{"className":"legal mt-10","dangerouslySetInnerHTML":{"__html":"$13"}}],["$","p",null,{"className":"mt-12 border-t border-line pt-6 text-sm text-soft","dangerouslySetInnerHTML":{"__html":"最終更新日: 2026年11月23日<br>運営者: Ryota Masuda"}}]]}],null,"$L14"]}]
+<p>写真の無断使用や、禁止事項に当たる写真、おかしなAIの文を見つけたときは、設定の「問題を知らせる」から開くサポートのページ（<a href="./support.html">https://ryota1222cx.github.io/miramake-support/support.html</a>）のとおりにお知らせください。</p>d:["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto max-w-3xl px-5 pb-20 pt-28","children":[["$","h1",null,{"className":"font-display text-[clamp(28px,6vw,40px)] font-extrabold leading-snug","children":"利用規約"}],["$","p",null,{"className":"mt-5 text-soft","dangerouslySetInnerHTML":{"__html":"本規約は、iOSアプリ「ミラメイク」(英語名 MiraMake。以下「本アプリ」)の利用条件を定めるものです。アプリ内に表示される利用規約と同じ内容です。"}}],["$","p",null,{"className":"legal mt-2 text-sm","dangerouslySetInnerHTML":{"__html":"<a href=\"./terms_en.html\">English version of these Terms of Use</a> / <a href=\"./terms_zh-hant.html\">本使用條款的繁體中文版</a>"}}],["$","div",null,{"className":"legal mt-10","dangerouslySetInnerHTML":{"__html":"$13"}}],["$","p",null,{"className":"mt-12 border-t border-line pt-6 text-sm text-soft","dangerouslySetInnerHTML":{"__html":"最終更新日: 2026年12月8日<br>運営者: Ryota Masuda"}}]]}],null,"$L14"]}]
 f:["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"利用規約 : ミラメイク(MiraMake)"}],["$","meta","1",{"name":"description","content":"ミラメイクを使うときの決まりを定めたページです。"}],["$","meta","2",{"name":"application-name","content":"ミラメイク"}],["$","meta","3",{"property":"og:title","content":"ミラメイク : なりたい顔との違いが色で出る顔診断アプリ"}],["$","meta","4",{"property":"og:description","content":"なりたい顔の写真を1枚えらんで今日の顔を撮ると、近さが0〜100%で出て、違うところが顔の写真の上に色で出ます。診断は端末の中だけで行います。iPhone と Android に対応。"}],["$","meta","5",{"property":"og:url","content":"https://ryota1222cx.github.io/miramake-support"}],["$","meta","6",{"property":"og:site_name","content":"ミラメイク(MiraMake)"}],["$","meta","7",{"property":"og:locale","content":"ja_JP"}],["$","meta","8",{"property":"og:image","content":"https://ryota1222cx.github.io/miramake-support/img/og.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"ミラメイク : なりたい顔との違いが色で出る顔診断アプリ"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"ミラメイク : なりたい顔との違いが色で出る顔診断アプリ"}],["$","meta","15",{"name":"twitter:description","content":"なりたい顔の写真を1枚えらんで今日の顔を撮ると、近さが0〜100%で出て、違うところが顔の写真の上に色で出ます。診断は端末の中だけで行います。iPhone と Android に対応。"}],["$","meta","16",{"name":"twitter:image","content":"https://ryota1222cx.github.io/miramake-support/img/og.png"}],["$","link","17",{"rel":"icon","href":"/miramake-support/img/icon.png"}],["$","link","18",{"rel":"apple-touch-icon","href":"/miramake-support/img/icon.png"}],["$","$L1a","19",{}]]}]}],null]}],null]}]
 1b:I[97367,["$2"],"OutletBoundary"]
 7:300
