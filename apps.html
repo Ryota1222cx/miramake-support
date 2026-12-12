@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>アプリの一覧</title>
+<meta name="description" content="ミラメイク、Judgit、ネッコ123、ココロネ、Unicorn Quiz の App Store のページへのリンク">
+<style>
+body {
+  margin: 0; background: #ffffff; color: #2b2630;
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  font-size: 17px; line-height: 1.7;
+}
+main { max-width: 480px; margin: 0 auto; padding: 32px 20px 48px; }
+h1 { font-size: 22px; margin: 0 0 20px; }
+a.app {
+  display: flex; align-items: center; gap: 16px; padding: 14px;
+  margin-bottom: 12px; border: 1px solid #e4dee6; border-radius: 16px;
+  color: inherit; text-decoration: none;
+}
+a.app img { width: 64px; height: 64px; border-radius: 14px; flex: none; }
+.name { font-weight: 700; font-size: 18px; }
+.tag { font-size: 15px; color: #6f6572; }
+footer { margin-top: 24px; font-size: 14px; color: #6f6572; }
+</style>
+</head>
+<body>
+<main>
+<h1>アプリの一覧</h1>
+<a class="app" data-id="6795734759" href="https://apps.apple.com/jp/app/id6795734759?pt=129223245&amp;ct=bio&amp;mt=8">
+  <img src="img/apps/miramake.png" alt="">
+  <div><div class="name">ミラメイク</div><div class="tag">顔診断アプリ・顔タイプ診断と記録</div></div>
+</a>
+<a class="app" data-id="6830531034" href="https://apps.apple.com/jp/app/id6830531034?pt=129223245&amp;ct=bio&amp;mt=8">
+  <img src="img/apps/judgit.png" alt="">
+  <div><div class="name">Judgit</div><div class="tag">司法書士 過去問・一問一答</div></div>
+</a>
+<a class="app" data-id="6836549958" href="https://apps.apple.com/jp/app/id6836549958?pt=129223245&amp;ct=bio&amp;mt=8">
+  <img src="img/apps/nekko.png" alt="">
+  <div><div class="name">ネッコ123</div><div class="tag">つまずきの根っこを見つける診断</div></div>
+</a>
+<a class="app" data-id="6818847736" href="https://apps.apple.com/jp/app/id6818847736?pt=129223245&amp;ct=bio&amp;mt=8">
+  <img src="img/apps/kokorone.png" alt="">
+  <div><div class="name">ココロネ</div><div class="tag">初対面の会話を振り返るアプリ</div></div>
+</a>
+<a class="app" data-id="6822587505" href="https://apps.apple.com/jp/app/id6822587505?pt=129223245&amp;ct=bio&amp;mt=8">
+  <img src="img/apps/unicorn.png" alt="">
+  <div><div class="name">Unicorn Quiz</div><div class="tag">MBAを1日5問</div></div>
+</a>
+<footer>どれも iPhone のアプリです。押すと App Store のページが開きます。</footer>
+</main>
+<script>
+(function () {
+  // プロフィールのリンクに ?s=ig_bio などを付け、どの媒体から来たかを App Store の集計で分ける
+  var allowed = ["ig_bio", "tt_bio", "yt_bio", "x_bio"];
+  var q = new URLSearchParams(location.search).get("s");
+  if (!q || allowed.indexOf(q) < 0) return;
+  document.querySelectorAll("a.app").forEach(function (a) {
+    a.href = a.href.replace("ct=bio", "ct=" + q);
+  });
+})();
+</script>
+</body>
+</html>
